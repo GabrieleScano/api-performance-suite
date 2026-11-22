@@ -1,14 +1,14 @@
 {
-  "date": "2026-11-21T14:40:25.550Z",
+  "date": "2026-11-22T14:34:19.592Z",
   "sha": "ac7b86a",
   "load": {
-    "p95": "2 ms",
+    "p95": "1 ms",
     "errorRate": "0.00%",
-    "rps": "22.1/s",
+    "rps": "22.0/s",
     "status": "passing"
   },
   "smoke": {
-    "p95": "2 ms",
+    "p95": "1 ms",
     "errorRate": "0.00%",
     "rps": "1.0/s",
     "status": "passing"
