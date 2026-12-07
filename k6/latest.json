@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-06T15:40:21.833Z",
+  "date": "2026-12-07T19:13:56.102Z",
   "sha": "ac7b86a",
   "load": {
     "p95": "1 ms",
     "errorRate": "0.00%",
-    "rps": "22.1/s",
+    "rps": "22.0/s",
     "status": "passing"
   },
   "smoke": {
