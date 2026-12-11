@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10T22:36:59.072Z",
+  "date": "2026-12-11T23:26:25.876Z",
   "sha": "ac7b86a",
   "load": {
     "p95": "1 ms",
@@ -8,7 +8,7 @@
     "status": "passing"
   },
   "smoke": {
-    "p95": "1 ms",
+    "p95": "2 ms",
     "errorRate": "0.00%",
     "rps": "1.0/s",
     "status": "passing"
