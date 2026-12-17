@@ -2128,7 +2128,63 @@
           ]
         }
       }
+    },
+    {
+      "runId": 50058007691,
+      "runNumber": 48,
+      "runUrl": "https://github.com/GabrieleScano/api-performance-suite/actions/runs/50058007691",
+      "sha": "ac7b86a",
+      "event": "schedule",
+      "date": "2026-12-17T13:00:29.055Z",
+      "target": "http://localhost:3001",
+      "tests": {
+        "load": {
+          "p95": 0.75,
+          "avg": 0.46,
+          "errorRate": 0,
+          "rps": 22.095,
+          "requests": 3320,
+          "thresholdsOk": true,
+          "thresholds": [
+            {
+              "metric": "create_booking_duration",
+              "expr": "p(95)<300",
+              "ok": true
+            },
+            {
+              "metric": "http_req_duration",
+              "expr": "p(95)<250",
+              "ok": true
+            },
+            {
+              "metric": "http_req_failed",
+              "expr": "rate<0.05",
+              "ok": true
+            }
+          ]
+        },
+        "smoke": {
+          "p95": 1.33,
+          "avg": 0.98,
+          "errorRate": 0,
+          "rps": 0.998,
+          "requests": 30,
+          "thresholdsOk": true,
+          "thresholds": [
+            {
+              "metric": "http_req_failed",
+              "expr": "rate<0.01",
+              "ok": true
+            },
+            {
+              "metric": "http_req_duration",
+              "expr": "p(95)<100",
+              "ok": true
+            }
+          ]
+        }
+      }
     }
   ],
-  "updated": "2026-12-16T17:13:00.059Z"
+  "updated": "2026-12-17T13:00:29.055Z"
 }
